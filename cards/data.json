@@ -6,29 +6,29 @@
   },
   "stars": 181,
   "langs": {
-    "C#": 2859642,
-    "TypeScript": 5902212,
+    "C#": 2874998,
+    "TypeScript": 5919661,
     "CSS": 821870,
-    "Dockerfile": 9872,
-    "JavaScript": 359175,
-    "HTML": 4742,
+    "Dockerfile": 9898,
+    "JavaScript": 359477,
+    "HTML": 4838,
     "PowerShell": 1081,
     "Astro": 253796,
+    "MDX": 72459,
     "Shell": 89200,
-    "MDX": 69712,
     "Python": 3229,
     "Java": 2007000,
     "Kotlin": 12412,
     "Scala": 48149
   },
   "npm": {
-    "@lyfie/luthor": 25270,
-    "@lyfie/luthor-headless": 24997
+    "@lyfie/luthor": 25738,
+    "@lyfie/luthor-headless": 25474
   },
   "docker": {
-    "total": 16911,
+    "total": 17108,
     "images": {
-      "papyra": 14433,
+      "papyra": 14630,
       "sweeprr": 2102,
       "codeimage-unlmtd": 376
     }
@@ -37,8 +37,8 @@
     {
       "repo": "lyfie-org/papyra",
       "name": "papyra",
-      "date": "2026-11-12T12:24:54Z",
-      "version": "v1.2.0",
+      "date": "2026-12-08T11:56:28Z",
+      "version": "v1.2.1",
       "pkgs": []
     },
     {
