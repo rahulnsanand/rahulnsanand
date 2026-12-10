@@ -22,15 +22,15 @@
     "Scala": 48149
   },
   "npm": {
-    "@lyfie/luthor": 25738,
-    "@lyfie/luthor-headless": 25474
+    "@lyfie/luthor": 26136,
+    "@lyfie/luthor-headless": 25878
   },
   "docker": {
-    "total": 17108,
+    "total": 17246,
     "images": {
-      "papyra": 14630,
+      "papyra": 14766,
       "sweeprr": 2102,
-      "codeimage-unlmtd": 376
+      "codeimage-unlmtd": 378
     }
   },
   "releases": [
