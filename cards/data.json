@@ -4,7 +4,7 @@
     "followers": 16,
     "since": 2018
   },
-  "stars": 185,
+  "stars": 186,
   "langs": {
     "C#": 2874998,
     "TypeScript": 5919661,
@@ -22,14 +22,14 @@
     "Scala": 48149
   },
   "npm": {
-    "@lyfie/luthor": 27233,
-    "@lyfie/luthor-headless": 26973
+    "@lyfie/luthor": 27995,
+    "@lyfie/luthor-headless": 27777
   },
   "docker": {
-    "total": 17992,
+    "total": 18184,
     "images": {
-      "papyra": 15380,
-      "sweeprr": 2198,
+      "papyra": 15569,
+      "sweeprr": 2201,
       "codeimage-unlmtd": 414
     }
   },
