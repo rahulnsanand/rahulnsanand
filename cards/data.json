@@ -4,7 +4,7 @@
     "followers": 16,
     "since": 2018
   },
-  "stars": 186,
+  "stars": 185,
   "langs": {
     "C#": 2874998,
     "TypeScript": 5919661,
@@ -26,10 +26,10 @@
     "@lyfie/luthor-headless": 27970
   },
   "docker": {
-    "total": 18289,
+    "total": 18456,
     "images": {
-      "papyra": 15667,
-      "sweeprr": 2208,
+      "papyra": 15821,
+      "sweeprr": 2221,
       "codeimage-unlmtd": 414
     }
   },
