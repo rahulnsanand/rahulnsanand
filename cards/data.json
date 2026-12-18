@@ -6,30 +6,30 @@
   },
   "stars": 185,
   "langs": {
-    "C#": 2874998,
-    "TypeScript": 5919661,
-    "CSS": 821870,
-    "Dockerfile": 9898,
-    "JavaScript": 359477,
-    "HTML": 4838,
+    "C#": 2913332,
+    "TypeScript": 5939996,
+    "CSS": 825596,
+    "Dockerfile": 11906,
+    "JavaScript": 359894,
+    "HTML": 5248,
     "PowerShell": 1081,
     "Astro": 253796,
     "MDX": 72459,
-    "Shell": 89200,
+    "Shell": 92622,
     "Python": 3229,
     "Java": 2007000,
     "Kotlin": 12412,
     "Scala": 48149
   },
   "npm": {
-    "@lyfie/luthor": 28191,
-    "@lyfie/luthor-headless": 27970
+    "@lyfie/luthor": 28467,
+    "@lyfie/luthor-headless": 28277
   },
   "docker": {
-    "total": 18456,
+    "total": 18590,
     "images": {
-      "papyra": 15821,
-      "sweeprr": 2221,
+      "papyra": 15949,
+      "sweeprr": 2227,
       "codeimage-unlmtd": 414
     }
   },
