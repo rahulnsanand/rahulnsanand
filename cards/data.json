@@ -4,14 +4,14 @@
     "followers": 16,
     "since": 2018
   },
-  "stars": 187,
+  "stars": 188,
   "langs": {
-    "C#": 3168039,
-    "TypeScript": 5979809,
-    "CSS": 827951,
+    "C#": 3195289,
+    "TypeScript": 6067417,
+    "CSS": 833511,
     "Dockerfile": 11906,
-    "JavaScript": 359894,
-    "HTML": 5248,
+    "JavaScript": 361672,
+    "HTML": 5543,
     "PowerShell": 1081,
     "Astro": 253796,
     "MDX": 72459,
@@ -26,10 +26,10 @@
     "@lyfie/luthor-headless": 28985
   },
   "docker": {
-    "total": 19133,
+    "total": 19325,
     "images": {
-      "papyra": 16476,
-      "sweeprr": 2243,
+      "papyra": 16655,
+      "sweeprr": 2256,
       "codeimage-unlmtd": 414
     }
   },
