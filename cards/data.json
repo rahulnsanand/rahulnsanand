@@ -7,13 +7,13 @@
   "stars": 191,
   "langs": {
     "C#": 4001028,
-    "TypeScript": 6500553,
+    "TypeScript": 6502304,
     "CSS": 871794,
     "Dockerfile": 14227,
-    "JavaScript": 373311,
+    "JavaScript": 375468,
     "HTML": 13507,
     "PowerShell": 1081,
-    "Astro": 254613,
+    "Astro": 254918,
     "MDX": 99630,
     "Shell": 98827,
     "Python": 3229,
@@ -26,9 +26,9 @@
     "@lyfie/luthor-headless": 31739
   },
   "docker": {
-    "total": 20463,
+    "total": 20578,
     "images": {
-      "papyra": 17768,
+      "papyra": 17883,
       "sweeprr": 2257,
       "codeimage-unlmtd": 438
     }
