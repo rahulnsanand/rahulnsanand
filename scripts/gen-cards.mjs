@@ -201,7 +201,7 @@ async function loadData() {
 
   return {
     user: { repos: user.public_repos, followers: user.followers, since: new Date(user.created_at).getUTCFullYear() },
-    stars, langs, npm, docker, releases: releases.slice(0, activity.limit),
+    stars, langs, npm, docker, releases,
   };
 }
 
@@ -308,12 +308,23 @@ function stack(t) {
   return svg({ w: W, h, title: profile.stack.map((g) => `${g.label}: ${g.items.join(", ")}`).join(". "), fonts: ["text", "mono"], t, body });
 }
 
-function releasesCard(t, items) {
-  const rowH = 40, top = 72;
-  const h = top + (Math.max(items.length, 1) - 1) * rowH + 36;
+const releaseSlug = (repo) => `release-${repo.split("/")[1].toLowerCase()}`;
+
+function releaseCards(t, releases) {
+  const items = profile.activity.releases.map((repo) => {
+    const found = releases.find((r) => r.repo === repo);
+    if (!found) throw new Error(`No stable release found for ${repo}`);
+    return found;
+  });
+  const rowH = 40, top = 72, headH = top - 21;
+  const h = top + (items.length - 1) * rowH + 36;
   const blurbs = profile.activity.blurbs ?? {};
-  const rows = items.map((it, i) => {
+  const slice = (y, sliceH, title, fonts, content) =>
+    svg({ w: W, h: sliceH, title, fonts, t, body: `<g transform="translate(0 ${-y})">${panel(t, 0, 0, W, h)}${content}</g>` });
+  const files = { "releases-head": slice(0, headH, "Latest releases", ["mono"], label(t, 40, 38, "latest releases")) };
+  items.forEach((it, i) => {
     const y = top + i * rowH;
+    const last = i === items.length - 1;
     const ver = chip(t, 0, 0, it.version, { size: 12, font: "mono", h: 24 });
     const verX = W - 40 - ver.w;
     const verSvg = chip(t, verX, y - 17, it.version, { size: 12, font: "mono", h: 24, color: t.brandText }).svg;
@@ -322,15 +333,14 @@ function releasesCard(t, items) {
     const extra = [blurbs[it.repo]?.blurb, it.pkgs.length > 1 ? it.pkgs.join(" + ") : null].filter(Boolean).join("  ·  ");
     const repoRight = verX - 16;
     const room = repoRight - textWidth(it.repo, 13, "mono") - 24 - blurbX;
-    return `<g class="fade" style="animation-delay:${i * 0.08}s">
+    const content = `<g class="fade" style="animation-delay:${i * 0.08}s">
 <text x="40" y="${y}" class="m mu" font-size="13">${it.date.slice(0, 10)}</text>
 <text x="${nameX}" y="${y}"><tspan class="tb fg" font-size="16">${esc(display)}</tspan><tspan dx="10" class="t mu" font-size="15">${esc(clip(extra, Math.floor(room / (15 * EM.text))))}</tspan></text>
 <text x="${repoRight}" y="${y}" text-anchor="end" class="m br" font-size="13">${esc(it.repo)}</text>${verSvg}
-${i < items.length - 1 ? `<line x1="40" y1="${y + 19}" x2="${W - 40}" y2="${y + 19}" stroke="${t.line}" opacity=".5"/>` : ""}</g>`;
-  }).join("");
-  const body = `${panel(t, 0, 0, W, h)}${label(t, 40, 38, "latest releases")}${rows || `<text x="40" y="${top}" class="t mu" font-size="15">No releases yet.</text>`}`;
-  const title = `Latest releases: ${items.map((i) => `${i.repo} ${i.version} (${i.date.slice(0, 10)})`).join("; ")}`;
-  return svg({ w: W, h, title, fonts: ["text", "textBold", "mono"], t, body });
+${last ? "" : `<line x1="40" y1="${y + 18.5}" x2="${W - 40}" y2="${y + 18.5}" stroke="${t.line}" opacity=".5"/>`}</g>`;
+    files[releaseSlug(it.repo)] = slice(y - 21, last ? h - y + 21 + 10 : rowH, `${it.repo} ${it.version} (${it.date.slice(0, 10)})`, ["text", "textBold", "mono"], content);
+  });
+  return files;
 }
 
 // GitHub linguist colours for the languages likely to show up.
@@ -400,7 +410,7 @@ for (const [name, t] of Object.entries(THEMES)) {
     header: header(t),
     now: now(t),
     stack: stack(t),
-    releases: releasesCard(t, data.releases),
+    ...releaseCards(t, data.releases),
     languages: languages(t, data.langs),
     numbers: numbers(t, data),
     ...Object.fromEntries(profile.links.map((l) => [`link-${l.id}`, linkTile(t, l)])),

@@ -125,7 +125,12 @@
       "lyfie-org",
       "rahulnsanand"
     ],
-    "limit": 6,
+    "releases": [
+      "lyfie-org/papyra",
+      "lyfie-org/luthor",
+      "lyfie-org/lyfie",
+      "rahulnsanand/TickTrack"
+    ],
     "blurbs": {
       "lyfie-org/luthor": {
         "name": "Luthor",
