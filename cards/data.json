@@ -6,15 +6,15 @@
   },
   "stars": 191,
   "langs": {
-    "C#": 3575380,
-    "TypeScript": 6177855,
-    "CSS": 837454,
-    "Dockerfile": 11929,
-    "JavaScript": 361672,
-    "HTML": 5543,
+    "C#": 4001028,
+    "TypeScript": 6500553,
+    "CSS": 871794,
+    "Dockerfile": 14227,
+    "JavaScript": 373311,
+    "HTML": 13507,
     "PowerShell": 1081,
-    "Astro": 253796,
-    "MDX": 72459,
+    "Astro": 254613,
+    "MDX": 99630,
     "Shell": 98827,
     "Python": 3229,
     "Java": 2007000,
@@ -26,9 +26,9 @@
     "@lyfie/luthor-headless": 31739
   },
   "docker": {
-    "total": 20396,
+    "total": 20463,
     "images": {
-      "papyra": 17701,
+      "papyra": 17768,
       "sweeprr": 2257,
       "codeimage-unlmtd": 438
     }
