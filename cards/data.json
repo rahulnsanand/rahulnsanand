@@ -4,10 +4,10 @@
     "followers": 16,
     "since": 2018
   },
-  "stars": 190,
+  "stars": 191,
   "langs": {
-    "C#": 3509640,
-    "TypeScript": 6165731,
+    "C#": 3575380,
+    "TypeScript": 6177855,
     "CSS": 837454,
     "Dockerfile": 11929,
     "JavaScript": 361672,
@@ -15,25 +15,32 @@
     "PowerShell": 1081,
     "Astro": 253796,
     "MDX": 72459,
-    "Shell": 98153,
+    "Shell": 98827,
     "Python": 3229,
     "Java": 2007000,
     "Kotlin": 12412,
     "Scala": 48149
   },
   "npm": {
-    "@lyfie/luthor": 31091,
-    "@lyfie/luthor-headless": 31066
+    "@lyfie/luthor": 31736,
+    "@lyfie/luthor-headless": 31739
   },
   "docker": {
-    "total": 20237,
+    "total": 20396,
     "images": {
-      "papyra": 17542,
+      "papyra": 17701,
       "sweeprr": 2257,
       "codeimage-unlmtd": 438
     }
   },
   "releases": [
+    {
+      "repo": "lyfie-org/papyra",
+      "name": "papyra",
+      "date": "2026-12-28T07:59:08Z",
+      "version": "v1.3.0",
+      "pkgs": []
+    },
     {
       "repo": "lyfie-org/luthor",
       "name": "luthor",
@@ -43,13 +50,6 @@
         "luthor",
         "headless"
       ]
-    },
-    {
-      "repo": "lyfie-org/papyra",
-      "name": "papyra",
-      "date": "2026-12-08T11:56:28Z",
-      "version": "v1.2.1",
-      "pkgs": []
     },
     {
       "repo": "lyfie-org/lyfie",
