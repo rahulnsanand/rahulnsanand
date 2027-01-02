@@ -4,31 +4,31 @@
     "followers": 16,
     "since": 2018
   },
-  "stars": 192,
+  "stars": 193,
   "langs": {
-    "C#": 4244505,
-    "TypeScript": 6734735,
+    "C#": 4245715,
+    "TypeScript": 6732625,
     "CSS": 907596,
     "Dockerfile": 15880,
-    "JavaScript": 401215,
+    "JavaScript": 405290,
     "HTML": 13507,
     "PowerShell": 1081,
-    "Astro": 248329,
+    "Astro": 250505,
     "MDX": 101634,
-    "Shell": 102467,
+    "Shell": 103496,
     "Python": 3229,
     "Java": 2007000,
     "Kotlin": 12412,
     "Scala": 48149
   },
   "npm": {
-    "@lyfie/luthor": 32875,
-    "@lyfie/luthor-headless": 32897
+    "@lyfie/luthor": 32992,
+    "@lyfie/luthor-headless": 33015
   },
   "docker": {
-    "total": 21334,
+    "total": 21516,
     "images": {
-      "papyra": 18635,
+      "papyra": 18817,
       "sweeprr": 2259,
       "codeimage-unlmtd": 440
     }
@@ -47,8 +47,7 @@
       "date": "2026-12-25T04:33:37Z",
       "version": "v2.11.16",
       "pkgs": [
-        "luthor",
-        "headless"
+        "luthor"
       ]
     },
     {
